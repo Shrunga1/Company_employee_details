@@ -3,7 +3,7 @@
     <http:listener-config name="company_employee_details-httpListenerConfig">
         <http:listener-connection host="0.0.0.0" port="8081" />
     </http:listener-config>
-    <apikit:config name="company_employee_details-config" api="resource::fab05db3-134b-447d-94d0-15ca71d14dcd:company_employee_details:1.0.0:raml:zip:company_employee_details.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
+    <apikit:config name="company_employee_details-config" api="resource::fab05db3-134b-447d-94d0-15ca71d14dcd:company_employee_details:1.0.1:raml:zip:company_employee_details.raml" outboundHeadersMapName="outboundHeaders" httpStatusVarName="httpStatus" />
     <flow name="company_employee_details-main">
         <http:listener config-ref="company_employee_details-httpListenerConfig" path="/api/*">
             <http:response statusCode="#[vars.httpStatus default 200]">
